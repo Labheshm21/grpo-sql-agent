@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+
+# Training artifacts
+checkpoints/
+outputs/
+wandb/
+
+# Generated databases
+*.sqlite
+*.sqlite3
+*.duckdb
