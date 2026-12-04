@@ -16,3 +16,7 @@ wandb/
 *.sqlite
 *.sqlite3
 *.duckdb
+
+# Downloaded and generated datasets
+data/raw/
+data/processed/
